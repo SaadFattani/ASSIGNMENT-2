@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+html{
+    background-image: url("images/login.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+.formcnt{
+     width: 60%;
+    margin: 50px auto;
+    padding: 18px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border: none;
+    border-radius: 16px;
+    background-color: rgb(32, 174, 221);
+}
+.avatarParent {
+    text-align: center;
+}
+.userAvatar {
+    width: 120px;
+    height: 120px;
+}
+.heading{
+    text-align: center;
+    font-size: 32px;
+    text-transform: uppercase;
+}
+.inputcnt{
+     margin-top: 30px;
+}
+.inputcnt input{
+     display: block;
+    width: 100%;
+    margin: 10px 0;
+    outline: none;
+    padding: 16px;
+    border: 1px solid grey;
+    border-radius: 8px;
+    font-size: 24px;
+}
+.inputcnt button{
+      width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2176FF;
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+.link1{
+    text-align: center;
+    font-size: 20px
+}
